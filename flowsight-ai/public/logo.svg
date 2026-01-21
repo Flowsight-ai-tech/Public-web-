@@ -1,0 +1,39 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Purple Background -->
+  <rect width="400" height="400" fill="#5B21B6" rx="20"/>
+  
+  <!-- Brain/Neural Network Icon -->
+  <g transform="translate(200, 130)">
+    <!-- Center circle -->
+    <circle cx="0" cy="0" r="8" fill="#F59E0B" stroke="#FCD34D" stroke-width="2"/>
+    
+    <!-- Top circles -->
+    <circle cx="-25" cy="-25" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="0" cy="-30" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="25" cy="-25" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    
+    <!-- Right circles -->
+    <circle cx="30" cy="0" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="25" cy="25" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    
+    <!-- Bottom circles -->
+    <circle cx="0" cy="30" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="-25" cy="25" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    
+    <!-- Left circle -->
+    <circle cx="-30" cy="0" r="7" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    
+    <!-- Connection lines -->
+    <line x1="0" y1="0" x2="-25" y2="-25" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="0" y2="-30" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="25" y2="-25" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="30" y2="0" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="25" y2="25" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="0" y2="30" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="-25" y2="25" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+    <line x1="0" y1="0" x2="-30" y2="0" stroke="#F59E0B" stroke-width="2" opacity="0.6"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="42" font-weight="900" text-anchor="middle" fill="#FCD34D" letter-spacing="2">FLOWSIGHT AI</text>
+</svg>
